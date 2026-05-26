@@ -1,0 +1,6 @@
+{
+  "name": "Cross-Asset Ratio Analyzer",
+  "description": "State of the art financial cross-asset ratio and macro-economic hedging and interactive visualization dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
